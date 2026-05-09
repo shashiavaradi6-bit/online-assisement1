@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Startup Website</title>
+
+    <style>
+
+        /* Reset Default Settings */
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body */
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header */
+        header{
+            background-color: #1e3a8a;
+            color: white;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 20px 50px;
+        }
+
+        /* Logo */
+        .logo{
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* Navigation */
+        nav ul{
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li{
+            margin-left: 25px;
+        }
+
+        nav ul li a{
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover{
+            color: yellow;
+        }
+
+        /* Hero Section */
+        .hero{
+            background: linear-gradient(to right, #2563eb, #60a5fa);
+
+            color: white;
+            text-align: center;
+
+            padding: 100px 20px;
+        }
+
+        .hero h1{
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p{
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        /* Button */
+        button{
+            background-color: white;
+            color: #2563eb;
+
+            border: none;
+            padding: 12px 25px;
+
+            font-size: 16px;
+            border-radius: 5px;
+
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background-color: #1e3a8a;
+            color: white;
+        }
+
+        /* Services Section */
+        .services{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+
+            padding: 50px;
+        }
+
+        /* Cards */
+        .card{
+            background-color: white;
+
+            width: 300px;
+            padding: 25px;
+
+            border-radius: 10px;
+            text-align: center;
+
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-5px);
+        }
+
+        .card h2{
+            margin-bottom: 15px;
+            color: #2563eb;
+        }
+
+        /* Footer */
+        footer{
+            background-color: #111827;
+            color: white;
+
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media(max-width: 768px){
+
+            header{
+                flex-direction: column;
+            }
+
+            nav ul{
+                flex-direction: column;
+                align-items: center;
+
+                margin-top: 15px;
+            }
+
+            nav ul li{
+                margin: 10px 0;
+            }
+
+            .services{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">
+            StartupX
+        </div>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Welcome to StartupX</h1>
+
+        <p>
+            We provide smart digital solutions for startups and businesses.
+        </p>
+
+        <button>
+            Learn More
+        </button>
+
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+
+        <div class="card">
+
+            <h2>Web Design</h2>
+
+            <p>
+                Modern and responsive website designs for businesses.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Development</h2>
+
+            <p>
+                Fast and secure web application development services.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Marketing</h2>
+
+            <p>
+                Digital marketing strategies to grow your business online.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 StartupX. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
